@@ -102,7 +102,7 @@ section.on{animation:pgIn .25s ease-out}
 </style>
 <header class="top"><div class="w">
 <a class="logo" href="#home" aria-label="DhafraLoop home"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="12" fill="none" stroke="#e9b44c" stroke-width="4" stroke-dasharray="58 18"/><path d="M24 5l4 6-7 1z" fill="#e4572e"/></svg><span class="lt">AR Educator Community Solutionaries Hub</span></a>
-<nav aria-label="Pages" id="topnav"><a href="#home">Home</a><a href="#challenge">Challenge</a><a href="#solutions">Solutions</a><a href="#impact">Impact</a><a href="#teachers">Teachers</a><a href="#spec">Handbook</a></nav><span id="pgTitle" class="pgT">Home</span>
+<nav aria-label="Pages" id="topnav"><a href="#home">Home</a><a href="#challenge">Challenge</a><a href="#solutions">Solutions</a><a href="#impact">Teacher impact</a><a href="#teachers">Teachers</a><a href="#spec">Handbook</a></nav><span id="pgTitle" class="pgT">Home</span>
 <button id="a11yBtn" class="edu a11b" aria-expanded="false" aria-controls="a11y" aria-label="Accessibility options">Aa</button>
 <button id="edu" class="edu" aria-pressed="false">Educator mode</button>
 </div></header>
@@ -377,7 +377,7 @@ section.on{animation:pgIn .25s ease-out}
 <a class="tile" href="#play"><span class="tl" style="background:#e4572e"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="7" width="18" height="11" rx="4"/><path d="M8 11v3M6.5 12.5h3"/><circle cx="15.5" cy="11.5" r="1" fill="currentColor"/><circle cx="17.5" cy="14" r="1" fill="currentColor"/></svg></span><span><b>Games for teachers</b><small>Three two-minute games with badges</small></span><span class="ch">›</span></a>
 <a class="tile" href="#challenge"><span class="tl" style="background:#10262c"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 21V4M6 4h11l-2 4 2 4H6"/></svg></span><span><b>The challenge</b><small>Track 2 brief, six ideas and who gains</small></span><span class="ch">›</span></a>
 <a class="tile" href="#market"><span class="tl" style="background:#7b3f16">A</span><span><b>DhafraLoop marketplace</b><small>Scan a stall, preorder, reorder from home</small></span><span class="ch">›</span></a><a class="tile" href="#youth"><span class="tl" style="background:#e4572e">B</span><span><b>YouthPreneur Dhafra</b><small>Book or list a youth-led service</small></span><span class="ch">›</span></a><a class="tile" href="#beyond"><span class="tl" style="background:#0d4d58">C</span><span><b>Beyond Liwa</b><small>Build a route across the region</small></span><span class="ch">›</span></a><a class="tile" href="#heritage"><span class="tl" style="background:#a3341f">D</span><span><b>Heritage-to-Home</b><small>Makers' stories that travel home</small></span><span class="ch">›</span></a><a class="tile" href="#return"><span class="tl" style="background:#b7791f">E</span><span><b>Return to Dhafra</b><small>Twelve reasons to come back</small></span><span class="ch">›</span></a>
-<a class="tile" href="#impact"><span class="tl" style="background:#0d4d58"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20V12M10 20V8M15 20v-6M20 20V5"/></svg></span><span><b>Impact and proof</b><small>Benefit tracker, pilot plan and evidence log</small></span><span class="ch">›</span></a>
+<a class="tile" href="#impact"><span class="tl" style="background:#0d4d58"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20V12M10 20V8M15 20v-6M20 20V5"/></svg></span><span><b>Teacher impact</b><small>Time saved, AI confidence, reflections and evidence</small></span><span class="ch">›</span></a>
 <a class="tile" href="#teachers"><span class="tl" style="background:#5b6b2f"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-4 3-6 6-6s6 2 6 6"/><path d="M16 5h5M16 9h5M18 13h3"/></svg></span><span><b>Teacher progress</b><small>Update your class project's stage</small></span><span class="ch">›</span></a>
 <a class="tile" href="#spec"><span class="tl" style="background:#e9b44c;color:#10262c"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h10a4 4 0 0 1 4 4v12H9a4 4 0 0 1-4-4z"/><path d="M9 8h6M9 12h6"/></svg></span><span><b>Educator handbook</b><small>Guides, briefs, milestones and the full specification</small></span><span class="ch">›</span></a>
 </div></div></section>
@@ -646,6 +646,38 @@ section.on{animation:pgIn .25s ease-out}
 </div></section>
 
 <style>
+#timpact{background:var(--bg)}
+.tk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:18px 0 26px}
+.tk div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px}
+.tk b{display:block;font-size:32px;line-height:1.1;font-weight:700;color:var(--sea)}
+:root[data-theme=dark] .tk b{color:#7cc5c9}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .tk b{color:#7cc5c9}}
+.tk span{font-size:14px}@media(max-width:700px){.tk{grid-template-columns:repeat(2,minmax(0,1fr))}.tk b{font-size:26px}}
+.conf{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.rl{list-style:none;padding:0;margin:0}.rl li{padding:12px 0;border-bottom:1px solid var(--line)}
+</style>
+<section class="band" id="timpact" data-page="impact"><div class="w">
+<div class="kick" style="color:var(--coralT)">Teacher impact</div>
+<h2>What changed in your teaching, counted honestly</h2>
+<p>The Hub is judged by what it does for educators: time saved, resources reused, confidence with AI, mentoring and learning that reaches the classroom. Log one change at a time; the totals below update as colleagues add theirs.</p>
+<div class="tk" id="tk"></div>
+<div class="split" style="margin-top:0">
+<div class="card"><h3>Log my classroom impact</h3>
+<p class="note">Use your role, not your name, and no student information. About two minutes.</p>
+<label for="iRole">Your role</label><select id="iRole"><option>Computing / ICT Teacher</option><option>Science Teacher</option><option>Mathematics Teacher</option><option>English Teacher</option><option>Social Studies Teacher</option><option>Arabic / Islamic Studies Teacher</option><option>School leader</option><option>Other</option></select>
+<label for="iWhat">What did you try?</label><select id="iWhat"><option>AI planning or feedback workflow</option><option>Reused a shared resource</option><option>Shared my own resource</option><option>Taught a challenge brief</option><option>Mentoring or coaching session</option><option>Cross-school collaboration</option><option>Applied professional learning in class</option><option>Used a teacher game as a class starter</option></select>
+<div class="conf"><div><label for="iMin">Minutes saved per week</label><input id="iMin" type="number" min="0" max="600" inputmode="numeric" placeholder="0"></div>
+<div><label for="iLrn">Learners reached</label><input id="iLrn" type="number" min="0" max="500" inputmode="numeric" placeholder="0"></div></div>
+<div class="conf"><div><label for="iB">Responsible-AI confidence before (1–5)</label><select id="iB"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option></select></div>
+<div><label for="iA">And now (1–5)</label><select id="iA"><option>1</option><option>2</option><option selected>3</option><option>4</option><option>5</option></select></div></div>
+<label for="iChg">What changed for you or your learners?</label><textarea id="iChg" rows="3" maxlength="400" placeholder="For example: marking feedback took half the time, and learners acted on it the next lesson."></textarea>
+<label for="iEv">Evidence you could show</label><select id="iEv"><option>Lesson plan or resource</option><option>Student work sample (anonymised)</option><option>Learner feedback</option><option>Observation note</option><option>Time log</option><option>None yet</option></select>
+<div class="chk"><label><input type="checkbox" id="iChk"> A colleague or mentor has seen this evidence</label></div>
+<button id="iSave">Save my impact</button><div class="msg" id="iMsg" role="status"></div>
+</div>
+<div><h3>Latest reflections</h3><ul class="rl" id="iList"></ul><p class="note" id="iEmpty">No reflections yet. Yours will be the first.</p></div>
+</div>
+</div></section>
+<style>
 #tracker{background:var(--sand);color:#10262c}
 #tracker .card{background:#fff8;border-color:#10262c22}
 #tracker .note{color:#3d4a40}
@@ -660,8 +692,9 @@ section.on{animation:pgIn .25s ease-out}
 .kpi span{font-size:14px}
 </style>
 <section class="band" id="tracker" data-page="impact"><div class="w">
-<div class="kick" style="color:#7a3a10">Community benefit tracker</div>
-<h2>Who gained, counted as it happens</h2>
+<div class="kick" style="color:#7a3a10">Community benefit tracker · a class investigation</div>
+<h2>Who in Al Dhafra gained, counted as it happens</h2>
+<p style="max-width:70ch">Use this with learners in maths, economics or business: model a fair split, then read the live counts from the solutions they tried.</p>
 <div class="split2">
 <div class="card"><h3>Simulate an AED 100 purchase</h3><p class="note">Simulation only. Real shares are agreed with sellers and shown before anyone pays.</p>
 <div class="sb" id="sbar"></div>
@@ -683,7 +716,7 @@ section.on{animation:pgIn .25s ease-out}
 .log th{font-weight:500;color:var(--mute)}
 </style>
 <section class="band" id="proof" data-page="impact"><div class="w">
-<div class="kick" style="color:var(--coralT)">Pilot and proof</div>
+<div class="kick" style="color:var(--coralT)">Class project evidence and pilot</div>
 <h2>Start small, record everything, then grow</h2>
 <p>A consent-based pilot with a handful of producers, youth teams and approved providers. Each step produces evidence the next one depends on.</p>
 <div class="steps">
@@ -693,16 +726,17 @@ section.on{animation:pgIn .25s ease-out}
 <div class="card"><h3>4 · Review</h3><p>Compare with a baseline: who benefited, by how much, what got in the way. Refine with community partners before adding payments or loyalty.</p></div>
 </div>
 <div class="split">
-<div><h3>Log pilot evidence</h3><p class="note">For the pilot team. No names or personal details. Mark a record verified only when you have seen a receipt, payment record or signed consent.</p>
-<label for="eType">Evidence</label><select id="eType"><option>Producer interview</option><option>Young person interview</option><option>Visitor survey</option><option>Completed order</option><option>Repeat order after the visit</option><option>Youth assignment paid</option><option>Workshop delivered</option><option>Story approved by maker</option></select>
+<div><h3>Log class project evidence</h3><p class="note">For teachers running a challenge brief. No student names, photos or grades. Mark a record verified only when a colleague, mentor or project lead has seen the evidence.</p>
+<label for="eType">Evidence</label><select id="eType"><optgroup label="Plan"><option>Needs survey completed</option><option>Unit plan and learning outcomes ready</option><option>Risk assessment approved</option><option>Parent or guardian consent collected</option></optgroup><optgroup label="Teach"><option>Lesson or workshop delivered</option><option>Student work sample (anonymised)</option><option>Exit ticket or learner reflection</option><option>Peer observation completed</option></optgroup><optgroup label="Partner"><option>Community partner meeting held</option><option>Producer or maker interview, with consent</option><option>Field visit to an approved site</option><option>Partner feedback received</option></optgroup><optgroup label="Share"><option>Prototype or pitch presented</option><option>Showcase or exhibition held</option><option>Resource shared to the Hub</option><option>Mentoring or coaching session</option></optgroup></select>
 <label for="eArea">Town</label><select id="eArea"></select>
-<label for="eAed">AED value (if any)</label><input id="eAed" type="number" min="0" step="1" inputmode="decimal">
-<label for="eNote">What happened</label><textarea id="eNote" rows="3" maxlength="400"></textarea>
-<div class="chk"><label><input type="checkbox" id="eVer"> Verified (receipt, payment record or signed consent seen)</label></div>
+<label for="eBrief">Challenge brief</label><select id="eBrief"><option>DhafraLoop marketplace</option><option>YouthPreneur Dhafra</option><option>Beyond Liwa</option><option>Heritage-to-Home</option><option>Return to Dhafra</option><option>Community Benefit Tracker</option><option>DhafraVerse journey</option></select>
+<label for="eAed">Learners involved</label><input id="eAed" type="number" min="0" max="500" step="1" inputmode="numeric">
+<label for="eNote">What happened (no student names)</label><textarea id="eNote" rows="3" maxlength="400"></textarea>
+<div class="chk"><label><input type="checkbox" id="eVer"> Verified: a colleague, mentor or lead has seen it</label></div>
 <button id="eAdd">Add to evidence log</button><div class="msg" id="eMsg" role="status"></div>
 </div>
-<div><h3>Evidence log</h3><div style="overflow-x:auto"><table class="log stack"><thead><tr><th>Date</th><th>Evidence</th><th>Town</th><th>AED</th><th>Status</th></tr></thead><tbody id="elog"></tbody></table></div>
-<p class="note" id="eEmpty">No evidence logged yet. Results appear here as the pilot records them.</p></div>
+<div><h3>Evidence log</h3><div style="overflow-x:auto"><table class="log stack"><thead><tr><th>Date</th><th>Evidence</th><th>Brief and town</th><th>Learners</th><th>Status</th></tr></thead><tbody id="elog"></tbody></table></div>
+<p class="note" id="eEmpty">No evidence logged yet. Each step your class completes appears here.</p></div>
 </div>
 </div></section>
 
@@ -1003,7 +1037,7 @@ function renderData(){const a=all(),of=t=>a.filter(x=>x.t===t);
  const K=[[fmt(sales),"preordered from local sellers"],[orders.length?Math.round(rep/orders.length*100)+"%":"–","of orders are repeat orders"],[orders.length?Math.round(out/orders.length*100)+"%":"–","of orders outside festival season"],[fmt(youthAed),"in youth bookings requested"],[of("youthOffer").length,"youth services listed"],[stops,"route stops beyond the festival grounds"],[towns,"towns with orders or bookings"],[of("optin").length,"visitors opted in to return"],[of("workshop").length,"workshop and talk requests"],[ev.filter(e=>e.ver).length+" / "+ev.length,"evidence records verified"]];
  $("kpis").innerHTML=K.map(k=>`<div class="kpi"><b>${esc(k[0])}</b><span>${esc(k[1])}</span></div>`).join("");
  const es=ev.sort((x,y)=>y.at-x.at).slice(0,30);$("eEmpty").hidden=!!es.length;
- $("elog").innerHTML=es.map(e=>`<tr><td>${esc(new Date(e.at).toLocaleDateString("en-GB",{day:"numeric",month:"short"}))}</td><td><b>${esc(e.k)}</b><div class="note">${esc(e.note)}</div></td><td>${esc(e.town)}</td><td>${e.aed?esc(fmt(e.aed)):""}</td><td>${e.ver?"Verified":"Self-reported"}</td></tr>`).join("");renderTeachers()}
+ $("elog").innerHTML=es.map(e=>`<tr><td>${esc(new Date(e.at).toLocaleDateString("en-GB",{day:"numeric",month:"short"}))}</td><td><b>${esc(e.k)}</b><div class="note">${esc(e.note)}</div></td><td>${esc(e.brief||"")}${e.brief?"<br>":""}<span class="note">${esc(e.town)}</span></td><td>${+e.lrn?esc(e.lrn):(e.aed?esc(fmt(e.aed)):"")}</td><td>${e.ver?"Verified":"Self-reported"}</td></tr>`).join("");renderTeachers();try{renderImpact()}catch(e){}}
 /* ---------- teacher progress ---------- */
 const STG=[["Joined","Picked a brief"],["Planned","Unit and risk checks ready"],["Teaching","Learners investigating"],["Piloting","Testing with a local partner"],["Shared","Evidence posted to the Hub"]];
 $("tStage").innerHTML=STG.map((s,i)=>`<option value="${i}">${i+1}. ${s[0]}: ${s[1]}</option>`).join("");
@@ -1023,7 +1057,7 @@ $("tSave").onclick=async()=>{$("tSave").disabled=true;try{track("stage",+$("tSta
  $("tMsg").textContent="Progress saved: "+STG[+$("tStage").value][0]+". "+m;$("tSave").disabled=false};
 
 $("eAdd").onclick=async()=>{const note=$("eNote").value.trim();if(!note){$("eMsg").textContent="Describe what happened first.";return}
- $("eAdd").disabled=true;$("eMsg").textContent=await add({t:"evidence",k:$("eType").value,town:$("eArea").value,aed:Math.max(0,+$("eAed").value||0),note:note.slice(0,400),ver:$("eVer").checked});
+ $("eAdd").disabled=true;$("eMsg").textContent=await add({t:"evidence",k:$("eType").value,town:$("eArea").value,brief:$("eBrief").value,lrn:Math.min(500,Math.max(0,+$("eAed").value||0)),note:note.slice(0,400),ver:$("eVer").checked});
  $("eNote").value="";$("eAed").value="";$("eVer").checked=false;$("eAdd").disabled=false};
 renderData();
 
@@ -1056,8 +1090,9 @@ youth:{t:"Brief B · YouthPreneur Dhafra",sub:"Enterprise · Careers · Personal
 beyond:{t:"Brief C · Beyond Liwa",sub:"Geography · Science · Heritage · Interdisciplinary",aim:"Learners design and justify a curriculum-linked journey that spreads visitors across the region.",steps:["Pre-visit: choose interests, length and season; read each stop's note.","Compare the route for Festival season and Summer. What changes and why?","Justify each stop against a learning outcome (water, biodiversity, heritage, energy).","Field work: use observation prompts and a field journal at approved sites only.","Post-visit: reflect in class and present how the route benefits towns beyond Liwa.","Press Save this route to count stops beyond the festival grounds in the tracker."],evid:["Annotated route and justification","Field journal","Post-visit reflection"],rub:["Each stop linked to an outcome","Season and safety considered","Benefit to other towns explained"],safe:["Marawah and other sensitive sites: approved access only, following Environment Agency – Abu Dhabi guidance; otherwise use boat-based, museum or virtual learning.","Full school risk assessment, consent, medical and supervision for every trip."]},
 heritage:{t:"Brief D · Heritage-to-Home",sub:"Arabic · Social studies · Media literacy · Design",aim:"Learners document local knowledge ethically and link a maker's story to their product.",steps:["Read the sample story pages. What makes a story respectful?","Plan an oral-history interview with a relative or community member, with their consent.","Record and draft the story; the person represented reviews and approves it.","Design a QR-linked story page for a product or workshop.","Discuss ownership: who decides how a story is used, and how it is withdrawn?"],evid:["Signed consent","Approved story page","Media-literacy reflection"],rub:["Consent and approval documented","Accurate, respectful storytelling","Credits the knowledge holder"],safe:["Nothing is published without the approval of the people represented.","Respect cultural ownership, privacy and intellectual property; offer a withdrawal route."]},
 return:{t:"Brief E · Return to Dhafra",sub:"Tourism · Marketing · Family learning",aim:"Learners design seasonal programmes that bring visitors back outside festival season.",steps:["Study the twelve-month calendar; mark the quiet months.","Choose one quiet month and design a family learning challenge or event for it.","Write an opt-in invitation with a clear one-tap opt-out.","Use Opt in to test the flow, and discuss why no contact details are stored.","Present how you would measure genuine repeat visits, not app downloads."],evid:["Seasonal programme plan","Opt-in invitation draft","Measurement plan"],rub:["Fits the season and climate","Respects consent and privacy","Measures real return visits"],safe:["Confirm event dates with organisers; the calendar is illustrative."]},
+timpact:{t:"Logging your teaching impact",sub:"All educators · Monthly",aim:"Record what changed in your practice so the Hub can show real value to educators, not just activity.",steps:["Pick the one thing you tried this month: an AI workflow, a reused resource, a challenge brief, mentoring or a collaboration.","Estimate minutes saved per week honestly; leave it at 0 if none.","Rate your responsible-AI confidence before and now.","Describe in a sentence what changed for you or your learners.","Name evidence you could show, and tick the box only if a colleague or mentor has seen it.","Review the totals at your next team meeting and agree one next step."],evid:["Monthly reflection","Evidence a colleague has seen"],rub:["Specific and honest","Linked to learners or workload"],safe:["Never include student names, photos or grades."]},
 tracker:{t:"Community Benefit Tracker",sub:"Maths · Data literacy · Economics",aim:"Learners examine transparent measures and tell simulated, estimated and verified figures apart.",steps:["Move the three sliders and record how the seller's share changes.","Calculate the seller's income for the class's preorders at two different splits.","Read the live tiles. Which are recorded, and which would need verification?","Debate: what is a fair split for sellers, young people and running costs?","Write a short impact statement that labels every figure honestly."],evid:["Calculation table","Labelled impact statement"],rub:["Correct calculations","Every figure labelled simulated, estimated or verified"],safe:["Never present illustrative figures as achieved results."]},
-proof:{t:"Pilot and evidence log",sub:"For project leads and Monitoring & Evaluation",aim:"Collect baseline and pilot evidence that shows who benefited, by how much, and what got in the way.",steps:["Record a baseline before the pilot starts (Discover step).","Log each piece of evidence with its town and any AED value; no names.","Tick Verified only when you have seen a receipt, payment record or signed consent.","Review the log monthly against the milestones in the Hub specification.","Use the log for the May 2027 evaluation report."],evid:["Evidence log","Evaluation report"],rub:["Baseline recorded","Verified and self-reported kept apart"]},
+proof:{t:"Class project evidence log",sub:"Teachers and project leads",aim:"Keep a simple trail of evidence for each class project, from planning to showcase.",steps:["Plan: log the needs survey, unit plan, approved risk assessment and consent forms before learners start.","Teach: log lessons delivered, anonymised work samples, exit tickets and peer observations.","Partner: log partner meetings, consented interviews and visits to approved sites only.","Share: log prototypes, showcases, resources shared to the Hub and mentoring sessions.","Ask a colleague, mentor or lead to check the evidence, then tick Verified.","Review the log monthly against the 2027 milestones in the handbook."],evid:["Evidence log","Verified items for the May 2027 evaluation"],rub:["Every stage has at least one item","Verified kept apart from self-reported"],safe:["No student names, photos or grades in notes.","Consent and risk assessment are logged before any visit or interview."]},
 teachers:{t:"Updating teacher progress",sub:"All educators",aim:"Keep the front-page pointers accurate so the team can see where every class project stands.",steps:["Choose your role (not your name) and the brief your class is working on.","Pick the furthest stage reached: Joined, Planned, Teaching, Piloting or Shared.","Enter the number of learners taking part.","Save. Updating the same brief again moves your project along rather than adding a new one.","Planned means the unit plan, risk assessment and consent forms are ready. Shared means evidence is posted to the Hub."],evid:["Stage updates over time"],rub:["Updated at least monthly"]},
 spec:{t:"Using the Hub specification",sub:"School leaders · Steering and project teams",aim:"Plan, run and evaluate the Hub from January to June 2027.",steps:["New to the Hub? Open the Start here tab: the journey and support services define what you get.","Classroom teachers: the Teach with it tab has every challenge brief with its guide.","Leaders: the Plan and lead tab holds objectives, roadmap, milestones, teams, risks and measures.","Assign each Responsible team and agree its owner.","Copy the Key milestones into your school calendar with their evidence of completion.","Review the Risk plan at each phase; act on every High risk.","Check every new feature against the Guiding principle questions.","Report against the Monitoring measures in the annual impact review."],evid:["Team register","Milestone evidence","Risk review notes"],rub:["Every milestone has evidence","High risks have contingency plans"]}};
 const list=(a,tag="ul")=>`<${tag}>${a.map(x=>`<li>${x}</li>`).join("")}</${tag}>`;
@@ -1082,6 +1117,18 @@ setEdu(eduOn);$("edu").onclick=()=>{setEdu(!eduOn);if(eduOn){const h=location.ha
 if(eduOn&&G[location.hash.slice(1)])openGuide(location.hash.slice(1));
 
 
+
+/* ---------- teacher impact ---------- */
+function renderImpact(){const L=all().filter(x=>x.t==="timpact"),n=L.length;
+ const roles=new Set(L.map(x=>x.role)).size,mins=L.reduce((s,x)=>s+(+x.min||0),0),lrn=L.reduce((s,x)=>s+(+x.lrn||0),0);
+ const dc=n?(L.reduce((s,x)=>s+(+x.a-+x.b),0)/n):0,reuse=L.filter(x=>/resource/i.test(x.what)).length,ment=L.filter(x=>/Mentoring|Cross-school/.test(x.what)).length,chk=L.filter(x=>x.chk).length;
+ const K=[[n,"impact reflections logged"],[roles,"teaching roles represented"],[n?(mins/60).toFixed(1):"–","hours saved per week, self-reported"],[lrn,"learners reached"],[n?(dc>0?"+":"")+dc.toFixed(1):"–","average change in responsible-AI confidence (1–5)"],[reuse,"resources reused or shared"],[ment,"mentoring sessions and collaborations"],[n?chk+" / "+n:"–","reflections seen by a colleague"]];
+ $("tk").innerHTML=K.map(k=>`<div><b>${esc(k[0])}</b><span>${k[1]}</span></div>`).join("");
+ const r=L.slice().sort((a,b)=>b.at-a.at).slice(0,8);$("iEmpty").hidden=!!r.length;
+ $("iList").innerHTML=r.map(x=>`<li><b>${esc(x.what)}</b><div class="note">${esc(x.role)}${+x.min?" · "+esc(x.min)+" min saved a week":""}${+x.lrn?" · "+esc(x.lrn)+" learners":""} · ${x.chk?"seen by a colleague":"self-reported"}</div>${x.chg?`<p style="margin:6px 0 0;font-size:15px">${esc(x.chg)}</p>`:""}</li>`).join("")}
+$("iSave").onclick=async()=>{const chg=$("iChg").value.trim();if(!chg){$("iMsg").textContent="Say briefly what changed first.";return}
+ $("iSave").disabled=true;const m=await add({t:"timpact",role:$("iRole").value,what:$("iWhat").value,min:Math.min(600,Math.max(0,+$("iMin").value||0)),lrn:Math.min(500,Math.max(0,+$("iLrn").value||0)),b:+$("iB").value,a:+$("iA").value,chg:chg.slice(0,400),ev:$("iEv").value,chk:$("iChk").checked});
+ $("iMsg").textContent="Thank you. "+m;$("iChg").value="";$("iMin").value="";$("iLrn").value="";$("iChk").checked=false;$("iSave").disabled=false};
 /* ---------- DhafraVerse simulator ---------- */
 function sim(){const v=id=>Math.max(0,+$(id).value||0);
  const book=v("vB")*v("vV")*12,mem=v("vM")*v("vMF"),uni=v("vU")*v("vUF"),par=v("vP"),tot=book+mem+uni+par,net=tot-v("vC");
@@ -1205,7 +1252,7 @@ $("readGo").onclick=()=>{try{SS.cancel();const txt=[...document.querySelectorAll
 $("readStop").onclick=()=>{try{SS.cancel()}catch(e){}};
 
 /* ---------- app router: one page per link ---------- */
-const PG={home:"Home",challenge:"The challenge",solutions:"Solutions",market:"Marketplace",youth:"YouthPreneur",beyond:"Beyond Liwa",heritage:"Heritage-to-Home",return:"Return to Dhafra",impact:"Impact and proof",teachers:"Teacher progress",spec:"Educator handbook"};
+const PG={home:"Home",challenge:"The challenge",solutions:"Solutions",market:"Marketplace",youth:"YouthPreneur",beyond:"Beyond Liwa",heritage:"Heritage-to-Home",return:"Return to Dhafra",impact:"Teacher impact",teachers:"Teacher progress",spec:"Educator handbook"};
 const SUBS=["market","youth","beyond","heritage","return"];
 SUBS.forEach((p,i)=>{const sec=document.querySelector(`section[data-page="${p}"] .w`);const d=document.createElement("div");
  d.innerHTML=`<div class="subnav"><a href="#solutions">‹ All solutions</a>${i<SUBS.length-1?`<a href="#${SUBS[i+1]}">Next: ${PG[SUBS[i+1]]} ›</a>`:`<a href="#impact">See the impact ›</a>`}</div><div class="solbar">${SUBS.map(q=>`<a href="#${q}" class="${q===p?"cur":""}">${PG[q]}</a>`).join("")}</div>`;
