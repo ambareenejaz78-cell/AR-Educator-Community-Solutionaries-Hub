@@ -187,16 +187,73 @@ The Digital Product Passport shows a sample product story and maker profile, wit
 - Experience bookings and payments are not operational.
 - Avoid collecting sensitive data until appropriate privacy and security controls are in place.
 
-## Prototype Files and Website
+| File | What it is |
+|---|---|
+| `index.html` | The full Hub: every page, game, guide, video player and both prototypes in one file. This is the only file the site needs. |
+| `estore.html` | The Community eStore prototype on its own page, with a link back to the Hub. |
+| `services.html` | The Community Connect prototype on its own page, with the animated platform tour and a link back to the Hub. |
+| `README.md` | This guide. |
 
-- **Educator Hub:** <https://ambareenejaz78-cell.github.io/AR-Educator-Community-Solutionaries-Hub/>
-- **eStore prototype:** `AR Educator Community Solutionaries Hub_estore_mvp_updated.html`
-- **Services with leaderboard:** `AR Educator Community Solutionaries Hub_services_leaderboard.html`
-- **Services with animated overview:** `AR Educator Community Solutionaries Hub_services_with_video.html`
-- **Video asset:** AR Educator Community Solutionaries Hub_animated_demo.mp4`
+All files are self-contained: no build step, no external libraries and no server code.
 
+---
 
-Only the Educator Hub URL is an existing website address supplied for the project. The other names refer to local files and are not confirmed published URLs.
+## What's on the site
+
+| Page | Highlights |
+|---|---|
+| **Home** | Welcome screen with name entry, live date and UAE time, time-on-Hub timer, teacher progress pointers, games, My progress (level, bars and badges) and the user-experience survey QR code. |
+| **Challenge** | The Track 2 brief, and who gains, what they gain and the proof it works. |
+| **Solutions** | DhafraLoop, DhafraVerse, the youth pathway, routes beyond the main festival site, heritage stories and return visits. |
+| **Impact** | Teacher-relevant impact measures, the evidence tracker and the proof log. |
+| **Teachers** | Teacher progress board, UAE Explorer, UAE history timeline, poets and poetry, dates and the Majlis, sustainability, and the Educator game zone. |
+| **eStore** | Community eStore prototype: product search, Digital Product Passport, seller registration and feedback. |
+| **Connect** | Community Connect prototype: services, enquiries, provider sign-up, Impact Points, leaderboard, animated tour and survey QR code. |
+| **Files** | Downloads and documents used in the project. |
+| **Handbook** | The educator specification, organised in tabs with step-by-step instructions. |
+
+### Games for educators (11)
+
+- **Home:** Who gains?, Honest numbers, Safe to go?
+- **Educator game zone:** Strong entry, Project stage sort, Every learner in, Curriculum connector
+- **UAE geography:** Which emirate?, Map quest
+- **Wellbeing break:** Tic-tac-toe, Wellbeing word search
+
+A score of 80% or more earns a badge. All results count towards **My progress**.
+
+### Educator features
+
+- **Educator mode:** a guide drawer that explains each interactive link when it is opened.
+- **Accessibility panel (Aa):** text size, high contrast, readable font, extra spacing, underlined links, reduced motion and a strong focus outline.
+- **Mobile app layout:** a bottom tab bar on phones and separate pages for each section.
+
+---
+
+## Publish on GitHub Pages
+
+1. Upload `index.html`, `estore.html`, `services.html` and `README.md` to the repository root, replacing older copies.
+2. Go to **Settings → Pages**.
+3. Choose **Deploy from a branch**, select `main` and `/ (root)`, then click **Save**.
+4. Wait 1–2 minutes, then open the live link above. Press **Ctrl + F5** (or **Cmd + Shift + R** on a Mac) if you still see the old version.
+
+---
+
+## Privacy and data
+
+- Names, progress, game scores, badges, time on the Hub and prototype entries are saved **only in the visitor's own browser** (localStorage). Nothing is sent to a server.
+- Clearing browser data resets progress. Progress does not move between devices.
+- All products, services, sellers and points in the prototypes are **fictional demonstration data**. No real orders, payments or bookings are processed.
+- The survey QR code opens a Microsoft Forms page in a new tab. Please do not enter names or student information.
+
+---
+
+## Content note
+
+History dates, poetry background and sustainability facts are a summary for lesson planning. Check them against your school's approved curriculum resources before teaching.
+
+---
+
+© 2026 AR Educator Community Solutionaries Hub. All rights reserved.## Prototype Files and Website
 
 ## Source Note
 
