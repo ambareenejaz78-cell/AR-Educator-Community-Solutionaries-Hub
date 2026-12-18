@@ -1,4 +1,4 @@
-# Al Dhafra Community Connect
+# AR Educator Community Solutionaries Hub Connect
 
 **Working MVP | Community eStore, Services & Impact Passport**
 
@@ -10,7 +10,7 @@ Community Solutionaries Project | Consolidated Prototype Document
 
 ## Executive Summary
 
-Al Dhafra Community Connect is a proposed digital platform that brings local products, community services, heritage experiences and participation rewards into one connected experience. It aims to help local entrepreneurs remain discoverable beyond the Liwa Festival. The current MVP consists of standalone HTML prototypes for the eStore and Services Hub, with demonstration-only product listings, enquiries, Impact Points, badges, leaderboard and an animated overview.
+AR Educator Community Solutionaries Hub is a proposed digital platform that brings local products, community services, heritage experiences and participation rewards into one connected experience. It aims to help local entrepreneurs remain discoverable beyond the Liwa Festival. The current MVP consists of standalone HTML prototypes for the eStore and Services Hub, with demonstration-only product listings, enquiries, Impact Points, badges, leaderboard and an animated overview.
 
 > **STATUS:** This is a functional demonstration, not a live marketplace. Sellers, prices and providers are illustrative. No real transactions, bookings, verified rewards or central data collection are active.
 
@@ -56,7 +56,7 @@ Festival visitors may discover local products and skills during a short visit, b
 
 The prototype contains 22 innovative product and experience concepts. The prices shown in the website are examples in AED, not seller quotations.
 
-### Taste Al Dhafra
+### Taste AR Educator Community Solutionaries Hub
 
 | Item | Example price (AED) | Description |
 | --- | --- | --- |
@@ -190,11 +190,11 @@ The Digital Product Passport shows a sample product story and maker profile, wit
 ## Prototype Files and Website
 
 - **Educator Hub:** <https://ambareenejaz78-cell.github.io/AR-Educator-Community-Solutionaries-Hub/>
-- **eStore prototype:** `al_dhafra_estore_mvp_updated.html`
-- **Services with leaderboard:** `al_dhafra_community_services_leaderboard.html`
-- **Services with animated overview:** `al_dhafra_community_services_with_video.html`
-- **Video asset:** `dhafra_animated_demo.mp4`
-- **User questionnaire:** `Al_Dhafra_Microsoft_Forms_Import.docx`
+- **eStore prototype:** `AR Educator Community Solutionaries Hub_estore_mvp_updated.html`
+- **Services with leaderboard:** `AR Educator Community Solutionaries Hub_services_leaderboard.html`
+- **Services with animated overview:** `AR Educator Community Solutionaries Hub_services_with_video.html`
+- **Video asset:** AR Educator Community Solutionaries Hub_animated_demo.mp4`
+
 
 Only the Educator Hub URL is an existing website address supplied for the project. The other names refer to local files and are not confirmed published URLs.
 
