@@ -198,9 +198,11 @@ The Digital Product Passport shows a sample product story and maker profile, wit
 
 Watch the AR Community Solutionaries MVP in action.
 
-[▶ Watch MVP Demo Video](https://github.com/ambareenejaz78-cell/AR-Educator-Community-Solutionaries-Hub/blob/main/AR%20Community%20Solutionaries.mp4)
+[▶ Watch MVP Demo Video](AR Community Solutionaries.mp4)
 All files are self-contained: no build step, no external libraries and no server code.
 
+### 🌐 Live Website
+[🚀 Explore the Live MVP](https://ambareenejaz78-cell.github.io/AR-Educator-Community-Solutionaries-Hub/)
 ---
 
 ## What's on the site
