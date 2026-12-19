@@ -197,14 +197,13 @@ The Digital Product Passport shows a sample product story and maker profile, wit
 ### 🎥 MVP Demonstration Video
 
 Watch the AR Community Solutionaries MVP in action.
-
+### 🌐 Live Website
+https://drive.google.com/drive/u/0/folders/1JVct4h0DzJ0uLNtJPG7279eCoDgvPI_g---
 [▶ Watch MVP Demo Video](AR Community Solutionaries.mp4)
 All files are self-contained: no build step, no external libraries and no server code.
-
-### 🌐 Live Website
+### 🎥 MVP Demo Video
 [🚀 Explore the Live MVP] https://drive.google.com/drive/u/0/folders/1JVct4h0DzJ0uLNtJPG7279eCoDgvPI_g
 
----
 
 ## What's on the site
 
