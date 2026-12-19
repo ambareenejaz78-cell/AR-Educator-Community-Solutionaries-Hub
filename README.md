@@ -7,7 +7,10 @@ Community Solutionaries Project | Consolidated Prototype Document
 *From festival visitors to lasting local opportunities*
 
 ---
+## 📊 Project Presentation
+- View our PowerPoint presentation to explore the AR Educator Community Solutionaries Hub, its working MVP, key features, feedback, improvements, and acknowledgements.
 
+- 📥 PASTE_POWERPOINT_FILE_LINK_HERE
 ## Executive Summary
 
 AR Educator Community Solutionaries Hub is a proposed digital platform that brings local products, community services, heritage experiences and participation rewards into one connected experience. It aims to help local entrepreneurs remain discoverable beyond the Liwa Festival. The current MVP consists of standalone HTML prototypes for the eStore and Services Hub, with demonstration-only product listings, enquiries, Impact Points, badges, leaderboard and an animated overview.
