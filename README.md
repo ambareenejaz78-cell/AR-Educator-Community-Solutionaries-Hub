@@ -202,7 +202,8 @@ Watch the AR Community Solutionaries MVP in action.
 All files are self-contained: no build step, no external libraries and no server code.
 
 ### 🌐 Live Website
-[🚀 Explore the Live MVP](https://ambareenejaz78-cell.github.io/AR-Educator-Community-Solutionaries-Hub/)
+[🚀 Explore the Live MVP] https://drive.google.com/drive/u/0/folders/1JVct4h0DzJ0uLNtJPG7279eCoDgvPI_g
+
 ---
 
 ## What's on the site
