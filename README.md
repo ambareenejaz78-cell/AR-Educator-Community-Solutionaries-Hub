@@ -193,17 +193,14 @@ The Digital Product Passport shows a sample product story and maker profile, wit
 | `estore.html` | The Community eStore prototype on its own page, with a link back to the Hub. |
 | `services.html` | The Community Connect prototype on its own page, with the animated platform tour and a link back to the Hub. |
 | `README.md` | This guide. |
+## 🌐 Live Website
+[🚀 Explore the Live MVP](https://ambareenejaz78-cell.github.io/AR-Educator-Community-Solutionaries-Hub/)
 
-### 🎥 MVP Demonstration Video
+## 🎥 MVP Demo Video
+[▶ Watch MVP Demo Video](https://github.com/ambareenejaz78-cell/AR-Educator-Community-Solutionaries-Hub/blob/main/AR%20Community%20Solutionaries.mp4)
 
-Watch the AR Community Solutionaries MVP in action.
-### 🌐 Live Website
-https://drive.google.com/drive/u/0/folders/1JVct4h0DzJ0uLNtJPG7279eCoDgvPI_g---
-[▶ Watch MVP Demo Video](AR Community Solutionaries.mp4)
-All files are self-contained: no build step, no external libraries and no server code.
-### 🎥 MVP Demo Video
-[🚀 Explore the Live MVP] https://drive.google.com/drive/u/0/folders/1JVct4h0DzJ0uLNtJPG7279eCoDgvPI_g
-
+## 📂 MVP Project Files
+[📁 View Files on Google Drive](https://drive.google.com/drive/u/0/folders/1JVct4h0DzJ0uLNtJPG7279eCoDgvPI_g)
 
 ## What's on the site
 
