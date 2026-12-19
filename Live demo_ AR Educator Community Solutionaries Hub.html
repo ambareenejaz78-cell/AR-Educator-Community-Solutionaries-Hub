@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Live demo: AR Educator Community Solutionaries Hub</title>
+<meta name="claude:search" content="A self-playing animated demo video of the AR Educator Community Solutionaries Hub website for Al Dhafra. It walks through the DhafraLoop marketplace, youth roles, regional route builder, return calendar, benefit tracker and educator tools in nine short scenes with captions and optional narration. Looks like a festival poster in sea teal, dune gold and sunset coral. Also known as a product walkthrough or explainer film.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#fbf3e2;--ink:#14343a;--mut:#4b676c;--card:#ffffff;--teal:#0f6e73;--on:#ffffff;--gold:#e0a93f;--coral:#e4553b;--line:#e6d9b8;--screen:#fff8e8;--qrbg:#fff}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0a1a1d;--ink:#eaf3f1;--mut:#a3c0bb;--card:#12302f;--teal:#3fbab2;--on:#06252a;--gold:#eec36a;--coral:#ff7f65;--line:#27494d;--screen:#0e2629}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0a1a1d;--ink:#eaf3f1;--mut:#a3c0bb;--card:#12302f;--teal:#3fbab2;--on:#06252a;--gold:#eec36a;--coral:#ff7f65;--line:#27494d;--screen:#0e2629}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 "Atkinson Hyperlegible","Trebuchet MS",Verdana,sans-serif}
+.wrap{max-width:430px;margin:0 auto;padding:18px 14px 26px}
+.hd{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px}
+.hd b{font:700 1.05rem/1.2 Georgia,"Times New Roman",serif}
+.live{display:inline-flex;align-items:center;gap:6px;font-size:.8rem;color:var(--coral);font-weight:700}
+.live i{width:9px;height:9px;border-radius:50%;background:var(--coral);animation:blink 1.2s infinite}
+@keyframes blink{50%{opacity:.25}}
+.phone{height:540px;display:flex;flex-direction:column;border:8px solid var(--ink);border-radius:30px;overflow:hidden;background:var(--screen)}
+.top{display:flex;justify-content:space-between;padding:8px 14px;background:var(--teal);color:var(--on);font-size:12px;font-weight:700}
+.stage{flex:1;position:relative;overflow:hidden;padding:16px}
+.stage.paused *{animation-play-state:paused!important}
+.tabs{display:flex;background:var(--card);border-top:1px solid var(--line)}
+.tabs span{flex:1;text-align:center;font-size:11px;padding:9px 0;color:var(--mut)}
+.tabs .on{color:var(--teal);font-weight:700;box-shadow:inset 0 3px var(--coral)}
+.s{height:100%;display:flex;flex-direction:column;gap:9px;justify-content:center}
+.s h2{font:700 1.45rem/1.15 Georgia,"Times New Roman",serif;margin:0}
+.s h3{font:700 1.15rem/1.2 Georgia,"Times New Roman",serif;margin:0}
+.s p{margin:0}
+.s small{color:var(--mut)}
+.c{text-align:center;align-items:center}
+.a{opacity:0;animation:in .6s var(--d,0s) both}
+@keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.badge{display:inline-block;background:var(--gold);color:#2b1d00;font-weight:700;font-size:.78rem;padding:3px 12px;border-radius:99px}
+.sun{width:130px;height:65px;border-radius:130px 130px 0 0;background:linear-gradient(var(--coral),var(--gold));margin-top:6px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.btn{display:inline-block;background:var(--teal);color:var(--on);font-weight:700;border-radius:99px;padding:8px 16px;font-size:.9rem;text-align:center}
+.press{animation:in .5s var(--d) both,press .45s var(--p) both}
+@keyframes press{50%{transform:scale(.93);filter:brightness(1.25)}}
+.chip{display:inline-block;border:1px solid var(--teal);color:var(--teal);border-radius:99px;padding:3px 10px;font-size:.8rem;margin:0 4px 4px 0;font-weight:700}
+.chip.g{background:var(--gold);border-color:var(--gold);color:#2b1d00}
+.crowd{font-size:1.3rem;letter-spacing:2px}
+.crowd i{font-style:normal;display:inline-block}
+.road{position:relative;height:96px;overflow:hidden}
+.coin{position:absolute;left:8px;background:var(--gold);color:#2b1d00;font-size:.72rem;font-weight:700;border-radius:99px;padding:2px 9px;animation:drift 2.2s var(--d) both ease-in}
+@keyframes drift{from{opacity:0;transform:translateX(0)}15%{opacity:1}to{opacity:0;transform:translateX(270px)}}
+.qr{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;width:92px;height:92px;padding:6px;background:var(--qrbg);border-radius:8px;position:relative;align-self:center}
+.qr u{display:block;background:#fff}.qr u.k{background:#111}
+.scan{position:absolute;left:0;right:0;height:3px;background:var(--coral);animation:scan 1s .3s 2 alternate both}
+@keyframes scan{from{top:4px}to{top:calc(100% - 7px)}}
+.toast{background:var(--teal);color:var(--on);border-radius:10px;padding:7px 12px;font-weight:700;font-size:.88rem}
+.ck{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:6px;background:var(--teal);color:var(--on);font-size:.8rem;margin-right:8px;flex:none}
+.row{display:flex;align-items:center}
+svg text{fill:var(--ink);font:700 11px "Trebuchet MS",sans-serif}
+.mon{display:grid;grid-template-columns:repeat(6,1fr);gap:5px}
+.mon span{text-align:center;padding:6px 0;border-radius:8px;background:var(--card);border:1px solid var(--line);font-size:.78rem}
+.mon span.h{animation:lit .5s var(--d) both}
+@keyframes lit{to{background:var(--coral);border-color:var(--coral);color:#fff;font-weight:700}}
+.sw{width:42px;height:24px;border-radius:99px;background:var(--line);position:relative;flex:none}
+.sw::after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#fff;animation:knob .4s 1.8s both}
+.sw{animation:swon .4s 1.8s both}
+@keyframes knob{to{transform:translateX(18px)}}
+@keyframes swon{to{background:var(--teal)}}
+.bar{display:flex;height:36px;border-radius:10px;overflow:hidden;background:var(--line)}
+.bar i{display:block;height:100%;animation:grow 1.1s var(--d) both ease-out}
+@keyframes grow{from{width:0}to{width:var(--w)}}
+.lg{display:flex;align-items:center;gap:8px;font-size:.88rem}
+.lg i{width:12px;height:12px;border-radius:3px;flex:none}
+.big{font:700 2.6rem/1 Georgia,serif;color:var(--teal)}
+.prog{height:10px;border-radius:99px;background:var(--line);overflow:hidden}
+.prog i{display:block;height:100%;background:var(--coral);animation:grow 1.6s .8s both;--w:60%}
+.cap{margin-top:14px;text-align:center;min-height:5.2em}
+.cap b{display:block;color:var(--coral);font-size:.85rem;margin-bottom:2px}
+.ctl{display:flex;align-items:center;gap:10px;margin-top:10px}
+button,.lnk{min-height:44px;min-width:44px;border:2px solid var(--teal);background:var(--card);color:var(--teal);border-radius:99px;font:700 .9rem inherit;padding:0 14px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+button.pri{background:var(--teal);color:var(--on)}
+button:focus-visible,a:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.track{flex:1;height:8px;border-radius:99px;background:var(--line);overflow:hidden}
+.track i{display:block;height:100%;width:0;background:var(--coral)}
+.dots{display:flex;justify-content:center;gap:2px;margin-top:6px}
+.dots button{min-height:32px;min-width:32px;border:0;background:none;padding:0}
+.dots button::before{content:"";width:11px;height:11px;border-radius:50%;background:var(--line);display:block}
+.dots button.on::before{background:var(--coral)}
+.tm{font-size:.8rem;color:var(--mut);min-width:5.5em;text-align:right}
+.foot{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:12px}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-delay:0s!important}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="hd"><b>AR Educator Community Solutionaries Hub</b><span class="live"><i></i>Live demo</span></div>
+  <div class="phone" role="img" aria-label="Animated demo of the Hub website">
+    <div class="top"><span>Al Dhafra Hub</span><span>Aa · Educator mode</span></div>
+    <div class="stage" id="stage"></div>
+    <div class="tabs" id="tabs"><span>Home</span><span>Challenge</span><span>Solutions</span><span>Impact</span><span>Teachers</span></div>
+  </div>
+  <div class="cap" id="cap" aria-live="polite"></div>
+  <div class="ctl">
+    <button class="pri" id="play" aria-label="Pause">⏸</button>
+    <div class="track"><i id="bar"></i></div>
+    <span class="tm" id="tm">0:00 / 1:06</span>
+  </div>
+  <div class="dots" id="dots"></div>
+  <div class="foot">
+    <button id="nar" aria-pressed="false">🔊 Narration off</button>
+    <a class="lnk" href="https://ambareenejaz78-cell.github.io/AR-Educator-Community-Solutionaries-Hub/" target="_blank" rel="noopener">Open the live site ↗</a>
+  </div>
+</main>
+<script>
+const D=s=>`style="--d:${s}s"`;
+const qr=()=>{let h='';for(let r=0;r<7;r++)for(let c=0;c<7;c++){const e=(r<3&&c<3)||(r<3&&c>3)||(r>3&&c<3)||((r*3+c*5+r*c)%4<2);h+=`<u class="${e?'k':''}"></u>`}return `<div class="qr a">${h}<em class="scan"></em></div>`};
+const S=[
+{d:6,tab:0,t:'Welcome',c:'Welcome to the AR Educator Community Solutionaries Hub, home of DhafraLoop for Track 2: Community.',h:()=>`<div class="s c"><span class="badge a">Track 2 · Community</span><h2 class="a" ${D(.3)}>AR Educator Community Solutionaries Hub</h2><p class="a" ${D(.8)}>DhafraLoop: from visitors to lasting opportunity</p><div class="sun a" ${D(1.2)}></div><small class="a" ${D(1.8)}>Inspired by Sheikh Zayed’s Vision. Powered by Educators. Enhanced by AI.</small></div>`},
+{d:7,tab:1,t:'The challenge',c:'Every year, hundreds of thousands of people visit Al Dhafra. When the season ends, most of the value drives away.',h:()=>`<div class="s"><h3 class="a">Festival season</h3><div class="crowd">${Array.from({length:10},(_,k)=>`<i class="a" ${D(.2+k*.12)}>🧑</i>`).join('')}</div><p class="a" ${D(1.6)}><b>Hundreds of thousands of visitors</b></p><div class="road">${[0,1,2,3,4].map(k=>`<b class="coin" style="--d:${2.6+k*.3}s;top:${k*17}px">AED</b>`).join('')}<span class="a" style="--d:2.4s;position:absolute;right:6px;top:30px;font-size:2rem">🚗</span></div><h3 class="a" ${D(4.6)}>Then the season ends, and the value drives away.</h3></div>`},
+{d:8,tab:2,t:'A · DhafraLoop marketplace',c:'Solution A: scan a QR code at a stall, preorder from the seller, and reorder from home in one tap.',h:()=>`<div class="s"><h3 class="a">Scan a stall. Keep the seller.</h3>${qr()}<div class="card a" ${D(2.2)}><b>Liwa palm farm</b><br>Khalas dates · 1 kg<br><small>Sample listing, not a real business</small></div><div style="text-align:center"><span class="btn press" style="--d:3s;--p:4.2s">Send preorder to seller</span></div><div class="toast a" ${D(4.8)}>✓ Preorder sent to the seller</div><div class="a" ${D(6)}><span class="chip g">↻ Back home? Reorder in one tap</span></div></div>`},
+{d:8,tab:2,t:'B · YouthPreneur Dhafra',c:'Solution B: young people list guiding, hosting and storytelling services, with training, a named supervisor and fair pay.',h:()=>{const L=['Skills and safety orientation completed','Supervising adult named for every booking','Parent or guardian consent recorded','Rate agreed and shown before booking'];return `<div class="s"><h3 class="a">Young people guide, host, create and earn</h3><div class="card">${L.map((x,k)=>`<div class="row a" style="--d:${.6+k*.9}s;padding:5px 0"><b class="ck a" style="--d:${1+k*.9}s">✓</b>${x}</div>`).join('')}</div><div class="card a" ${D(4.8)}><b>Heritage storytelling walk</b><br><small>Liwa · age band 16–17 · now live</small></div><div class="a" ${D(5.8)}><span class="chip g">Trained</span><span class="chip g">Supervised</span><span class="chip g">Paid fairly</span></div></div>`}},
+{d:8,tab:2,t:'C · Beyond Liwa',c:'Solution C: Beyond Liwa builds a route across the whole region, from the dunes to the coast and the islands.',h:()=>{const P=[['Liwa',150,160,.5],['Madinat Zayed',140,110,1.4],['Al Mirfa',120,75,2.1],['Sir Bani Yas',65,58,2.8],['Dalma',38,30,3.5]];return `<div class="s"><h3 class="a">Build a route across the whole region</h3><svg viewBox="0 0 320 190" width="100%" role="img" aria-label="Approximate route from Liwa to Dalma"><rect width="320" height="190" rx="12" fill="#f1dfae" opacity=".55"/><path d="M0 0H190Q130 50 100 70Q60 85 0 80Z" fill="#2a9aa0" opacity=".35"/><path pathLength="100" d="M150 160L140 110L120 75L65 58L38 30" fill="none" stroke="#e4553b" stroke-width="3" stroke-dasharray="100" stroke-dashoffset="100" style="animation:dr 3.2s .6s forwards"/>${P.map(p=>`<g class="a" ${D(p[3])}><circle cx="${p[1]}" cy="${p[2]}" r="6" fill="#0f6e73" stroke="#fff" stroke-width="2"/><text x="${p[1]+11}" y="${p[2]+4}">${p[0]}</text></g>`).join('')}</svg><div class="a" ${D(4.2)}><span class="chip">Two days</span><span class="chip">Heritage</span><span class="chip">Cooler months</span></div><small class="a" ${D(5)}>Map positions are approximate. Restricted sites are offered only through approved access.</small></div><style>@keyframes dr{to{stroke-dashoffset:0}}</style>`}},
+{d:8,tab:2,t:'D + E · Heritage and Return',c:'Solutions D and E: stories travel home with the product, and a twelve-month calendar gives visitors reasons to return.',h:()=>{const M=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];const H={Dec:.6,Mar:1.1,Jul:1.6,Oct:2.1};return `<div class="s"><div class="card a"><small>Heritage-to-Home</small><br>“My grandmother wove this pattern…”<br><small>A maker’s story, approved by them, linked by QR to the product.</small></div><h3 class="a" ${D(.4)}>Twelve reasons to come back</h3><div class="mon">${M.map(m=>`<span class="${H[m]?'h':''}" ${H[m]?`style="--d:${H[m]+.5}s"`:''}>${m}</span>`).join('')}</div><p class="a" ${D(3)}><small>Festival in December, spring reorders, the summer date harvest.</small></p><div class="card row a" style="--d:1.4s;justify-content:space-between;gap:10px"><span><b>Invite me back</b><br><small>Opt in. One-tap opt-out.</small></span><span class="sw"></span></div></div>`}},
+{d:7,tab:3,t:'Community benefit tracker',c:'The benefit tracker makes every dirham visible. In this illustrative AED 100 purchase, 85 stays with the local seller.',h:()=>`<div class="s"><h3 class="a">Who gained, counted as it happens</h3><div class="card a" ${D(.3)}><small>Simulate an AED 100 purchase</small><div class="big">AED 85</div><small>stays with the local seller</small></div><div class="bar"><i style="--w:85%;--d:.8s;background:var(--teal)"></i><i style="--w:6%;--d:1.2s;background:var(--gold)"></i><i style="--w:8%;--d:1.4s;background:var(--coral)"></i><i style="--w:1%;--d:1.6s;background:var(--ink)"></i></div><div class="a" ${D(2)}><div class="lg"><i style="background:var(--teal)"></i>AED 85 to the local seller</div><div class="lg"><i style="background:var(--gold)"></i>AED 6 to a young host or creator</div><div class="lg"><i style="background:var(--coral)"></i>AED 8 platform and payment costs</div><div class="lg"><i style="background:var(--ink)"></i>AED 1 community fund</div></div><small class="a" ${D(3)}>Illustrative split. Real shares are agreed with sellers and shown before anyone pays.</small></div>`},
+{d:8,tab:4,t:'For educators',c:'For educators: quick games, progress badges, an accessibility panel, and Educator mode with a classroom guide for every solution.',h:()=>`<div class="s"><h3 class="a">Learn the Hub by playing</h3><div class="card a" ${D(.4)}><b>Games for teachers</b> <small>2 minutes each</small><br><span class="chip">Who gains</span><span class="chip">Honest numbers</span><span class="chip">Safe delivery</span></div><div class="card a" ${D(1.2)}><b>My progress</b><div class="prog"><i></i></div><small>Badges and levels, saved on this device only</small></div><div class="card a" ${D(2)}><b>Accessibility</b><br><span class="chip g">Text size</span><span class="chip g">High contrast</span><span class="chip g">Easy-read font</span><span class="chip g">Read aloud</span></div><div class="card a" ${D(2.8)}><b>Educator mode</b><br><small>Step-by-step guides and class briefs for each solution</small></div></div>`},
+{d:6,tab:0,t:'Join in',c:'Learn together. Innovate together. Sustain together.',h:()=>`<div class="s c"><div class="sun a"></div><h2 class="a" ${D(.5)}>Learn together. Innovate together. Sustain together.</h2><p class="a" ${D(1.2)}>“Tourism should not just bring people to Al Dhafra. It should bring lasting opportunities to the people of Al Dhafra.”</p><a class="btn a" ${D(2)} href="https://ambareenejaz78-cell.github.io/AR-Educator-Community-Solutionaries-Hub/" target="_blank" rel="noopener">Open the live site</a><small class="a" ${D(2.6)}>Concept-stage prototype with sample data.</small></div>`}
+];
+const starts=[];let total=0;S.forEach(s=>{starts.push(total);total+=s.d});
+const $=id=>document.getElementById(id);
+const stage=$('stage'),cap=$('cap'),play=$('play'),bar=$('bar'),tm=$('tm'),dots=$('dots'),tabs=[...$('tabs').children],nar=$('nar');
+let cur=-1,t=0,playing=true,last=performance.now(),narr=false;
+const f=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
+S.forEach((s,k)=>{const b=document.createElement('button');b.setAttribute('aria-label','Scene '+(k+1)+': '+s.t);b.onclick=()=>{t=starts[k];playing=true;go(k);ui()};dots.appendChild(b)});
+function speak(x){try{if(!('speechSynthesis' in window))return;speechSynthesis.cancel();if(narr&&playing)speechSynthesis.speak(new SpeechSynthesisUtterance(x))}catch(e){}}
+function go(n){cur=n;stage.innerHTML=S[n].h();cap.innerHTML=`<b>${S[n].t}</b>${S[n].c}`;tabs.forEach((x,k)=>x.className=k===S[n].tab?'on':'');[...dots.children].forEach((x,k)=>x.className=k===n?'on':'');speak(S[n].c)}
+function ui(){stage.classList.toggle('paused',!playing);const ended=t>=total-.01;play.textContent=playing?'⏸':(ended?'↺':'▶');play.setAttribute('aria-label',playing?'Pause':(ended?'Replay':'Play'))}
+play.onclick=()=>{if(!playing&&t>=total-.01){t=0;go(0)}playing=!playing;try{if(narr&&'speechSynthesis' in window)playing?speechSynthesis.resume():speechSynthesis.pause()}catch(e){}ui()};
+nar.onclick=()=>{narr=!narr;nar.setAttribute('aria-pressed',narr);nar.textContent=narr?'🔊 Narration on':'🔊 Narration off';if(narr)speak(S[cur].c);else try{speechSynthesis.cancel()}catch(e){}};
+function tick(now){const dt=Math.min((now-last)/1000,.1);last=now;
+ if(playing){t+=dt;if(t>=total){t=total;playing=false;ui()}
+  let k=0;S.forEach((s,j)=>{if(t>=starts[j])k=j});if(k!==cur)go(k)}
+ bar.style.width=(t/total*100)+'%';tm.textContent=f(t)+' / '+f(total);requestAnimationFrame(tick)}
+go(0);ui();requestAnimationFrame(tick);
+</script>
+</body>
+</html>
